@@ -6,7 +6,7 @@ pipeline {
         stage('Clonage') {
             steps {
                 git branch: 'main',
-                    url: 'https://github.com/VOTRE_USER/mon_projet.git'
+                    url: 'https://github.com/glitchhunters09/mon_projet.git'
             }
         }
 
